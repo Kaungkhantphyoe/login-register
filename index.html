@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Login & Register</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <div class="form-box login">
+        <form>
+          <h2>Login</h2>
+          <div class="input-group">
+            <i class="fa-solid fa-user"></i
+            ><input type="text" placeholder="Username" />
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i
+            ><input type="password" placeholder="Password" />
+          </div>
+          <a href="#" class="forgot-link">Forgot Password?</a>
+          <button type="submit" class="btn">Login</button>
+          <p>or login with social platforms</p>
+          <div class="social-icons">
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+          </div>
+        </form>
+      </div>
+
+      <div class="form-box register">
+        <form>
+          <h2>Registration</h2>
+          <div class="input-group">
+            <i class="fa-solid fa-user"></i
+            ><input type="text" placeholder="Username" />
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-envelope"></i
+            ><input type="email" placeholder="Email" />
+          </div>
+          <div class="input-group">
+            <i class="fa-solid fa-lock"></i
+            ><input type="password" placeholder="Password" />
+          </div>
+          <button type="submit" class="btn">Register</button>
+          <p>or register with social platforms</p>
+          <div class="social-icons">
+            <i class="fa-brands fa-google"></i>
+            <i class="fa-brands fa-facebook-f"></i>
+            <i class="fa-brands fa-github"></i>
+            <i class="fa-brands fa-linkedin-in"></i>
+          </div>
+        </form>
+      </div>
+
+      <div class="toggle-box">
+        <div class="toggle-panel toggle-left">
+          <h1>Welcome Back!</h1>
+          <p>Already have an Account?</p>
+          <button class="btn transparent" id="login-btn">Login</button>
+        </div>
+        <div class="toggle-panel toggle-right">
+          <h1>Hello, Welcome</h1>
+          <p>Don't have an Account?</p>
+          <button class="btn transparent" id="register-btn">Register</button>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
